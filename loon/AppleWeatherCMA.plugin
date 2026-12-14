@@ -21,9 +21,9 @@ DOMAIN, tether.edge.apple, REJECT-DROP
 DOMAIN-SUFFIX, tthr.apple.com, REJECT-DROP
 
 [Script]
-response if ${url} ~= /^https?:\/\/weatherkit\.apple\.com\/api\/v[12]\/weather\//i then script-path=https://raw.githubusercontent.com/YOUR_NAME/loon-weather-cma/main/dist/cma.response.bundle.js, requires-body=true, binary-body-mode=true, tag=天气数据 中国气象局
+response if ${url} ~= /^https?:\/\/weatherkit\.apple\.com\/api\/v[12]\/weather\//i then script-path=https://raw.githubusercontent.com/kant799/kant799.github.io/refs/heads/main/loon/cma.response.bundle.js, requires-body=true, binary-body-mode=true, tag=天气数据 中国气象局
 
-response if ${url} ~= /^https?:\/\/weatherkit\.apple\.com\/api\/v[12]\/availability\//i then script-path=https://raw.githubusercontent.com/YOUR_NAME/loon-weather-cma/main/dist/cma.response.bundle.js, requires-body=true, binary-body-mode=true, tag=天气可用性
+response if ${url} ~= /^https?:\/\/weatherkit\.apple\.com\/api\/v[12]\/availability\//i then script-path=https://raw.githubusercontent.com/kant799/kant799.github.io/refs/heads/main/loon/cma.response.bundle.js, requires-body=true, binary-body-mode=true, tag=天气可用性
 
 [MitM]
 hostname=%APPEND% weatherkit.apple.com
